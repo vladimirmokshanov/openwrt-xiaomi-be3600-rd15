@@ -1,0 +1,3 @@
+# Contributing / Вклад
+
+Please share only reproducible, sanitized diagnostics on your exact hardware model. Do not post firmware binaries, stock images, device-specific raw dumps, keys, private network details or third-party copyrighted material without clear redistribution permission. Cite exact source commits and preserve original licenses. Issue reports should separate physical observations from offline testing. No automated publishing pipeline is configured. Contributions to existing OpenWrt-derived GPL files follow GPL-2.0-only; LuCI-derived files follow their Apache-2.0 terms. Any newly authored contribution should state its license explicitly. Source-only materials here are not a complete firmware build.

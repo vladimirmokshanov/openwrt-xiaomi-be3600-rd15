@@ -1,0 +1,237 @@
+{
+  "source/variants/stable/etc/config/network": {
+    "sha256": "4696fbf6e193a4f03db89107f0e4b00a8b101cbb65b32c141a86964c252146b3",
+    "mode": "0o600",
+    "publication_sha256": "4696fbf6e193a4f03db89107f0e4b00a8b101cbb65b32c141a86964c252146b3"
+  },
+  "source/variants/stable/etc/config/firewall": {
+    "sha256": "3b1b915dd2d06f249c851f03389e68d3a2be30813f21436fe37af3e487847927",
+    "mode": "0o644",
+    "publication_sha256": "3b1b915dd2d06f249c851f03389e68d3a2be30813f21436fe37af3e487847927"
+  },
+  "source/variants/stable/etc/config/dhcp": {
+    "sha256": "f40a27e11eb98573eae5c14dd2e432abeb70270d4a670ac250242af5befcda44",
+    "mode": "0o644",
+    "publication_sha256": "f40a27e11eb98573eae5c14dd2e432abeb70270d4a670ac250242af5befcda44"
+  },
+  "source/variants/stable/etc/config/wireless": {
+    "sha256": "901e6eaffc449be05c8672284e9c51a116aa0d17d602eea30e8da3bd6712c0f2",
+    "mode": "0o600",
+    "publication_sha256": "901e6eaffc449be05c8672284e9c51a116aa0d17d602eea30e8da3bd6712c0f2"
+  },
+  "source/variants/stable/etc/config/uhttpd": {
+    "sha256": "52a889e5c3fbe37c297c93c81aed975ccb0f7165f20295902b32e5823bc7d5d3",
+    "mode": "0o644",
+    "publication_sha256": "52a889e5c3fbe37c297c93c81aed975ccb0f7165f20295902b32e5823bc7d5d3"
+  },
+  "source/variants/stable/etc/config/dropbear": {
+    "sha256": "229eb2fafc7596e644721b292aeb253024823a3b5fb5df4471c93ca1bacc40b9",
+    "mode": "0o644",
+    "publication_sha256": "229eb2fafc7596e644721b292aeb253024823a3b5fb5df4471c93ca1bacc40b9"
+  },
+  "source/variants/stable/etc/init.d/uhttpd": {
+    "sha256": "1569b6a457521c2c89104d40a0064d323259fbdfd7118054924cf15159f77b6a",
+    "mode": "0o755",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "9e373494a6e39b4b424b561c561c7cd8532c52febb2f3d326631f1235e6236d5"
+  },
+  "source/variants/stable/etc/init.d/dropbear": {
+    "sha256": "aa2f2eb8be5a9d6181365d27264281c9480544dc0ae4fa9941cbc24c8f1a3d4b",
+    "mode": "0o755",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "ae91e9eceed0cb8bb8e7ef935d27799c2948b023e2339fa33415579e8c303cd3"
+  },
+  "source/variants/stable/etc/rc.common": {
+    "sha256": "4f05ff7332ff2269682eaacccff4cd847f1dd8980d43e507417616e3c18466c1",
+    "mode": "0o755",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "8026ea562b5bc36188efa429c4e8060b1b961a80d09773e706b4056dff1c516a"
+  },
+  "source/variants/stable/etc/uci-defaults/zz-rd15-public-setup": {
+    "sha256": "860398f1c139582ddad6f463daf10e85fc6e38ae5ed6914f39bc1e0db673e6a5",
+    "mode": "0o755",
+    "publication_sha256": "860398f1c139582ddad6f463daf10e85fc6e38ae5ed6914f39bc1e0db673e6a5"
+  },
+  "source/variants/stable/usr/sbin/rd15-ssh-ready": {
+    "sha256": "1492591990238f798baa42d2d7d4885eaa7dab636ad953c2b8b7fff9a5b5c812",
+    "mode": "0o755",
+    "publication_sha256": "1492591990238f798baa42d2d7d4885eaa7dab636ad953c2b8b7fff9a5b5c812"
+  },
+  "source/variants/stable/usr/share/rpcd/ucode/luci": {
+    "sha256": "1bc28f42112972df3fc021586b2edb0d50ff9545dcc1a92c565a07c68cec772e",
+    "mode": "0o664",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "ce043881aaad19a792ef98cb7d7933c1924620592666b76b9e5c214f6877b955"
+  },
+  "source/variants/stable/etc/rd15-public-profile": {
+    "sha256": "02c6f472aef7f96d2e2614fe1624f845aa39c963a5eeea2384c60836c89c4043",
+    "mode": "0o644",
+    "publication_sha256": "02c6f472aef7f96d2e2614fe1624f845aa39c963a5eeea2384c60836c89c4043"
+  },
+  "source/variants/manual/etc/config/network": {
+    "sha256": "4696fbf6e193a4f03db89107f0e4b00a8b101cbb65b32c141a86964c252146b3",
+    "mode": "0o600",
+    "publication_sha256": "4696fbf6e193a4f03db89107f0e4b00a8b101cbb65b32c141a86964c252146b3"
+  },
+  "source/variants/manual/etc/config/firewall": {
+    "sha256": "3b1b915dd2d06f249c851f03389e68d3a2be30813f21436fe37af3e487847927",
+    "mode": "0o644",
+    "publication_sha256": "3b1b915dd2d06f249c851f03389e68d3a2be30813f21436fe37af3e487847927"
+  },
+  "source/variants/manual/etc/config/dhcp": {
+    "sha256": "f40a27e11eb98573eae5c14dd2e432abeb70270d4a670ac250242af5befcda44",
+    "mode": "0o644",
+    "publication_sha256": "f40a27e11eb98573eae5c14dd2e432abeb70270d4a670ac250242af5befcda44"
+  },
+  "source/variants/manual/etc/config/wireless": {
+    "sha256": "901e6eaffc449be05c8672284e9c51a116aa0d17d602eea30e8da3bd6712c0f2",
+    "mode": "0o600",
+    "publication_sha256": "901e6eaffc449be05c8672284e9c51a116aa0d17d602eea30e8da3bd6712c0f2"
+  },
+  "source/variants/manual/etc/config/uhttpd": {
+    "sha256": "52a889e5c3fbe37c297c93c81aed975ccb0f7165f20295902b32e5823bc7d5d3",
+    "mode": "0o644",
+    "publication_sha256": "52a889e5c3fbe37c297c93c81aed975ccb0f7165f20295902b32e5823bc7d5d3"
+  },
+  "source/variants/manual/etc/config/dropbear": {
+    "sha256": "229eb2fafc7596e644721b292aeb253024823a3b5fb5df4471c93ca1bacc40b9",
+    "mode": "0o644",
+    "publication_sha256": "229eb2fafc7596e644721b292aeb253024823a3b5fb5df4471c93ca1bacc40b9"
+  },
+  "source/variants/manual/etc/init.d/uhttpd": {
+    "sha256": "1569b6a457521c2c89104d40a0064d323259fbdfd7118054924cf15159f77b6a",
+    "mode": "0o755",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "9e373494a6e39b4b424b561c561c7cd8532c52febb2f3d326631f1235e6236d5"
+  },
+  "source/variants/manual/etc/init.d/dropbear": {
+    "sha256": "aa2f2eb8be5a9d6181365d27264281c9480544dc0ae4fa9941cbc24c8f1a3d4b",
+    "mode": "0o755",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "ae91e9eceed0cb8bb8e7ef935d27799c2948b023e2339fa33415579e8c303cd3"
+  },
+  "source/variants/manual/etc/rc.common": {
+    "sha256": "4f05ff7332ff2269682eaacccff4cd847f1dd8980d43e507417616e3c18466c1",
+    "mode": "0o755",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "8026ea562b5bc36188efa429c4e8060b1b961a80d09773e706b4056dff1c516a"
+  },
+  "source/variants/manual/etc/uci-defaults/zz-rd15-public-setup": {
+    "sha256": "860398f1c139582ddad6f463daf10e85fc6e38ae5ed6914f39bc1e0db673e6a5",
+    "mode": "0o755",
+    "publication_sha256": "860398f1c139582ddad6f463daf10e85fc6e38ae5ed6914f39bc1e0db673e6a5"
+  },
+  "source/variants/manual/usr/sbin/rd15-ssh-ready": {
+    "sha256": "1492591990238f798baa42d2d7d4885eaa7dab636ad953c2b8b7fff9a5b5c812",
+    "mode": "0o755",
+    "publication_sha256": "1492591990238f798baa42d2d7d4885eaa7dab636ad953c2b8b7fff9a5b5c812"
+  },
+  "source/variants/manual/usr/share/rpcd/ucode/luci": {
+    "sha256": "1bc28f42112972df3fc021586b2edb0d50ff9545dcc1a92c565a07c68cec772e",
+    "mode": "0o664",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "ce043881aaad19a792ef98cb7d7933c1924620592666b76b9e5c214f6877b955"
+  },
+  "source/variants/manual/etc/rd15-public-profile": {
+    "sha256": "02c6f472aef7f96d2e2614fe1624f845aa39c963a5eeea2384c60836c89c4043",
+    "mode": "0o644",
+    "publication_sha256": "02c6f472aef7f96d2e2614fe1624f845aa39c963a5eeea2384c60836c89c4043"
+  },
+  "source/variants/nov/etc/config/network": {
+    "sha256": "4696fbf6e193a4f03db89107f0e4b00a8b101cbb65b32c141a86964c252146b3",
+    "mode": "0o600",
+    "publication_sha256": "4696fbf6e193a4f03db89107f0e4b00a8b101cbb65b32c141a86964c252146b3"
+  },
+  "source/variants/nov/etc/config/firewall": {
+    "sha256": "3b1b915dd2d06f249c851f03389e68d3a2be30813f21436fe37af3e487847927",
+    "mode": "0o644",
+    "publication_sha256": "3b1b915dd2d06f249c851f03389e68d3a2be30813f21436fe37af3e487847927"
+  },
+  "source/variants/nov/etc/config/dhcp": {
+    "sha256": "f40a27e11eb98573eae5c14dd2e432abeb70270d4a670ac250242af5befcda44",
+    "mode": "0o644",
+    "publication_sha256": "f40a27e11eb98573eae5c14dd2e432abeb70270d4a670ac250242af5befcda44"
+  },
+  "source/variants/nov/etc/config/wireless": {
+    "sha256": "901e6eaffc449be05c8672284e9c51a116aa0d17d602eea30e8da3bd6712c0f2",
+    "mode": "0o600",
+    "publication_sha256": "901e6eaffc449be05c8672284e9c51a116aa0d17d602eea30e8da3bd6712c0f2"
+  },
+  "source/variants/nov/etc/config/uhttpd": {
+    "sha256": "52a889e5c3fbe37c297c93c81aed975ccb0f7165f20295902b32e5823bc7d5d3",
+    "mode": "0o644",
+    "publication_sha256": "52a889e5c3fbe37c297c93c81aed975ccb0f7165f20295902b32e5823bc7d5d3"
+  },
+  "source/variants/nov/etc/config/dropbear": {
+    "sha256": "229eb2fafc7596e644721b292aeb253024823a3b5fb5df4471c93ca1bacc40b9",
+    "mode": "0o644",
+    "publication_sha256": "229eb2fafc7596e644721b292aeb253024823a3b5fb5df4471c93ca1bacc40b9"
+  },
+  "source/variants/nov/etc/init.d/uhttpd": {
+    "sha256": "c64cd1bc508097681975c48ab239915ce62d44ce39bdfc7f1e368b78ba8c3d08",
+    "mode": "0o755",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "419a7a669248997dd31e8da1a9333dfd70bef38243f175ad9b4b83690109cdf1"
+  },
+  "source/variants/nov/etc/init.d/dropbear": {
+    "sha256": "aa2f2eb8be5a9d6181365d27264281c9480544dc0ae4fa9941cbc24c8f1a3d4b",
+    "mode": "0o755",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "ae91e9eceed0cb8bb8e7ef935d27799c2948b023e2339fa33415579e8c303cd3"
+  },
+  "source/variants/nov/etc/rc.common": {
+    "sha256": "dd8ae95c78d10cccf78cb487874f163ace4c1ee14dace05fe28393b19ba639e4",
+    "mode": "0o775",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "4e10bfec77bc1e412940d02b34ac9d62e5e0225d581dd8381100bf44f7a86c1a"
+  },
+  "source/variants/nov/etc/uci-defaults/zz-rd15-public-setup": {
+    "sha256": "860398f1c139582ddad6f463daf10e85fc6e38ae5ed6914f39bc1e0db673e6a5",
+    "mode": "0o755",
+    "publication_sha256": "860398f1c139582ddad6f463daf10e85fc6e38ae5ed6914f39bc1e0db673e6a5"
+  },
+  "source/variants/nov/usr/sbin/rd15-ssh-ready": {
+    "sha256": "1492591990238f798baa42d2d7d4885eaa7dab636ad953c2b8b7fff9a5b5c812",
+    "mode": "0o755",
+    "publication_sha256": "1492591990238f798baa42d2d7d4885eaa7dab636ad953c2b8b7fff9a5b5c812"
+  },
+  "source/variants/nov/usr/share/rpcd/ucode/luci": {
+    "sha256": "979e97606669e21eb6c0723aa7806f967994d9ea6a0fb503530f11a7c29d84ad",
+    "mode": "0o664",
+    "publication_note": "Added prominent modification comment; reference/runtime SHA above unchanged for provenance.",
+    "publication_sha256": "a17acec40c4aab16e3c751c6073093aa151f763cc85ae5734cecc362ee4f5275"
+  },
+  "source/variants/nov/etc/rd15-public-profile": {
+    "sha256": "02c6f472aef7f96d2e2614fe1624f845aa39c963a5eeea2384c60836c89c4043",
+    "mode": "0o644",
+    "publication_sha256": "02c6f472aef7f96d2e2614fe1624f845aa39c963a5eeea2384c60836c89c4043"
+  },
+  "LICENSES/GPL-2.0.txt": {
+    "sha256": "4a4d5c03ac503d809243f9d8de5517601e345990a85b6a59666c3f1caca02474",
+    "publication_sha256": "4a4d5c03ac503d809243f9d8de5517601e345990a85b6a59666c3f1caca02474"
+  },
+  "LICENSES/Apache-2.0.txt": {
+    "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+    "publication_sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+  },
+  "LICENSES/OpenWrt-COPYING.txt": {
+    "sha256": "d7bcdf97912effaa40a12a4f7a7ac4038e247e405679ab4e5f0aa0e5dc3789ef",
+    "publication_sha256": "d7bcdf97912effaa40a12a4f7a7ac4038e247e405679ab4e5f0aa0e5dc3789ef"
+  },
+  "source/diagnostics/rd15-mark.c": {
+    "sha256": "b9176265c6a59dca826a11e022b09e9994277b3497e5be6f81a603205a05640f",
+    "publication_sha256": "b9176265c6a59dca826a11e022b09e9994277b3497e5be6f81a603205a05640f"
+  },
+  "source/kernel-patches/01-CVE-2022-47929.patch": {
+    "sha256": "dedb514d52ecb78eab68c9cadbb6dd355c0b9d13aaae61b6d49166c3e35ce2ee",
+    "publication_sha256": "dedb514d52ecb78eab68c9cadbb6dd355c0b9d13aaae61b6d49166c3e35ce2ee"
+  },
+  "source/kernel-patches/02-CVE-2023-32233.patch": {
+    "sha256": "ff736996b0ed829fdfcabce8492f6cf741594a8bc7b648bf6d33e7e713b31255",
+    "publication_sha256": "ff736996b0ed829fdfcabce8492f6cf741594a8bc7b648bf6d33e7e713b31255"
+  },
+  "source/kernel-patches/03-CVE-2024-1086-qsdk.patch": {
+    "sha256": "f1bb98d72d22c9dd1619b9235bbe983b62aa78f3da72b7082e09e76dbcd3ff62",
+    "publication_sha256": "f1bb98d72d22c9dd1619b9235bbe983b62aa78f3da72b7082e09e76dbcd3ff62"
+  }
+}

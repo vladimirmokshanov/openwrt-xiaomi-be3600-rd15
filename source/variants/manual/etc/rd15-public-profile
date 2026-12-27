@@ -1,0 +1,1 @@
+RD15 isolated LuCI onboarding; port4 only; root password initially unset; HTTPS device-local; Dropbear gated until personal password hash; no auto slot confirmation.

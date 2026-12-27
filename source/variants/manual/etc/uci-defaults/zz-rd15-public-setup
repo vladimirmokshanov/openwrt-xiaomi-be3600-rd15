@@ -1,0 +1,14 @@
+#!/bin/sh
+# First boot only; never reset an existing owner's password/configuration.
+for cfg in network dhcp wireless dropbear firewall uhttpd; do
+  cp /rom/etc/config/$cfg /etc/config/$cfg || exit 1
+done
+uci set system.@system[0].hostname='rd15'
+uci commit system || exit 1
+for svc in dnsmasq odhcpd zabbix_agentd pbr socat be3600-boot-confirm; do
+  [ ! -x /etc/init.d/$svc ] || /etc/init.d/$svc disable
+done
+/etc/init.d/rpcd enable || exit 1
+/etc/init.d/uhttpd enable || exit 1
+/etc/init.d/dropbear enable || exit 1
+exit 0

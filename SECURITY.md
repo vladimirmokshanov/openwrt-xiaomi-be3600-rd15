@@ -1,0 +1,3 @@
+# Security
+
+Unofficial research, not a supported security product. Old vendor QSDK kernel 5.4.213 and vendor OpenSSL 1.1.1l remain important risks. Three selected CVE backports do not establish comprehensive coverage. Management is intended only on an isolated local cable until a unique owner password is set; keep credentials private, do not expose management on WAN. Generic V3 is not production-ready or approved for unattended installation. Never post raw partition dumps, calibration data, password hashes, SSH host/private keys, MAC/serials or sensitive logs in public issues. Redact personal information even if a report is otherwise useful. No binary distribution until the rights and corresponding-source gate is resolved.
