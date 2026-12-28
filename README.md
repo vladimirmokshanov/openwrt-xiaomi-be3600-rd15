@@ -18,3 +18,5 @@ Stable r2 has three selected security backports (CVE-2022-47929, CVE-2023-32233,
 [Versions and hashes](docs/VERSIONS.md) · [Installation (documented lab trial, not a release)](docs/INSTALLATION.en.md) · [Recovery](docs/RECOVERY.ru.md) · [Local-source build approach](docs/BUILD.md) · [License audit](docs/LICENSE-AUDIT.md).
 
 `source/` provides selected text overlay/config, GPL kernel patches and diagnostic marker source; it is **not complete corresponding source** for the firmware. No stock images, Qualcomm/vendor binary blobs, cached compiled stages, personal configuration or keys are included. Byte-identical packaging was verified from cached source-derived stages, not a clean end-to-end cold build. Credits: RomikB, OpenWrt/LuCI, Linux, Qualcomm Innovation Center/CodeLinaro and upstream contributors. All third-party copyright/licence terms remain applicable.
+
+**28 December update:** [r3-A-AP selective kernel backports and physical validation](docs/security/2026-12-28-r3-a-ap/) (source-only, four additional upstream fixes; no firmware binary).

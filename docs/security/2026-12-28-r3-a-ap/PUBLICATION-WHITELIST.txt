@@ -1,0 +1,12 @@
+PUBLICATION-WHITELIST.txt
+README.md
+README.ru.md
+SHA256SUMS
+licenses/GPL-2.0
+licenses/LINUX-COPYING
+licenses/Linux-syscall-note
+licenses/README.md
+patches/01-ipv6-fragment-lifetime.patch
+patches/03-CVE-2023-0590-linux-4.19.300.patch
+patches/05-CVE-2023-4622.patch
+patches/06-CVE-2023-31085.patch

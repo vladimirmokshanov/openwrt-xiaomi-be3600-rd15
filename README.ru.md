@@ -19,3 +19,5 @@ Stable r2 содержит три целевых backport CVE-2022-47929, CVE-20
 [Карта вариантов и SHA256](docs/VERSIONS.md) · [Процедура установки (экспериментальная, не для выполнения сейчас)](docs/INSTALLATION.ru.md) · [Recovery](docs/RECOVERY.ru.md) · [Сборка из собственного легально полученного stock](docs/BUILD.md) · [Лицензии](docs/LICENSE-AUDIT.md).
 
 Исходники в `source/` — выбранные текстовые overlay/config, GPL kernel patches и исходник фазовых меток; это **не полный corresponding source** к образу. Публичный архив не включает closed vendor firmware, донор, compiled stage, приватные пути/конфиги/ключи и собственные бинарники. Повторяемая упаковка из кешированных stages проверена; полный cold build не доказан. Не используйте чужие закрытые образы. Спасибо RomikB, проектам OpenWrt/LuCI, Linux, Qualcomm Innovation Center/CodeLinaro и другим авторам исходных компонентов; сторонние права сохраняются.
+
+**Обновление 28 декабря:** [r3-A-AP: выборочные исправления ядра и физические испытания](docs/security/2026-12-28-r3-a-ap/README.ru.md) (четыре дополнительных upstream-патча, публикация только исходного кода, без бинарной прошивки).

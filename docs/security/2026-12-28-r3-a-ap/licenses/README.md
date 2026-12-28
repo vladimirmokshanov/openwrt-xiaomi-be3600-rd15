@@ -1,0 +1,7 @@
+# Upstream patch attribution and license scope
+
+The four patch files are exact, unmodified Linux stable commit exports. Original commit authors, sign-offs, notices, commit messages and diff contents are preserved. Each archive SHA-256 was compared against an independently downloaded upstream export, with all four matching exactly.
+
+The Linux kernel's top-level COPYING at all four referenced commits is identical (`ee5808b032a67f587d3541099d46de34f5bec8cd5976114ba07f1299ee6001ff`). The changed files `net/ipv6/ip6_output.c`, `net/unix/af_unix.c`, and `drivers/mtd/ubi/build.c` carry GPL-2.0-or-later SPDX identifiers. `net/sched/sch_api.c` at the referenced 4.19 stable commit carries an explicit GPL version 2-or-later notice. The accompanying GPL-2.0 text, Linux COPYING and Linux-syscall-note are verbatim from the [Linux stable tree at commit 6b6d3be](https://github.com/gregkh/linux/tree/6b6d3be3661bff2746cab26147bd629aa034e094). The syscall exception is included as referenced by the top-level COPYING; it does not change the licenses of the four kernel implementation files.
+
+This license inventory applies to the four upstream patches, not an entire firmware image. No closed Qualcomm/Xiaomi components, binaries, private settings or complete corresponding-source claim are included. Public upstream author emails in the verbatim commit exports are original attribution, not private deployment data.
