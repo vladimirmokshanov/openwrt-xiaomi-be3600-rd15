@@ -1,0 +1,49 @@
+test,outer_family,inner_family,streams,direction,run,duration_s,receiver_mbps,sender_mbps,retransmits,rd15_cpu_total_busy_pct,rd15_cpu_busiest_core_pct,peer_cpu_total_busy_pct,wg_transfer_rx_bytes,wg_transfer_tx_bytes
+Raw TCP IPv4,,4,1,rd15_to_gateway,1,6.01,768.219,768.666,20343,24.2,43.9,14.7,,
+Raw TCP IPv4,,4,1,rd15_to_gateway,2,6.0,613.439,613.968,12897,19.3,35.3,13.6,,
+Raw TCP IPv4,,4,1,rd15_to_gateway,3,6.0,755.853,755.946,15751,24.6,52.7,18.2,,
+Raw TCP IPv4,,4,4,rd15_to_gateway,1,6.0,903.525,903.95,15051,33.2,58.4,14.2,,
+Raw TCP IPv4,,4,1,gateway_to_rd15,1,6.0,890.082,889.993,0,30.1,73.6,13.2,,
+Raw TCP IPv4,,4,1,gateway_to_rd15,2,6.0,925.738,926.05,0,34.2,66.2,6.9,,
+Raw TCP IPv4,,4,1,gateway_to_rd15,3,6.0,925.729,925.175,0,33.1,66.2,10.8,,
+Raw TCP IPv4,,4,4,gateway_to_rd15,1,6.0,924.512,924.367,0,33.9,41.7,12.2,,
+Raw TCP IPv6,,6,1,rd15_to_gateway,1,6.0,829.878,829.523,612,26.8,61.8,9.3,,
+Raw TCP IPv6,,6,1,rd15_to_gateway,2,6.0,833.319,834.208,200,27.4,61.9,12.0,,
+Raw TCP IPv6,,6,1,rd15_to_gateway,3,6.01,864.523,863.813,529,27.7,52.2,12.2,,
+Raw TCP IPv6,,6,4,rd15_to_gateway,1,6.01,924.357,923.591,1664,38.2,43.9,25.6,,
+Raw TCP IPv6,,6,1,gateway_to_rd15,1,6.0,911.411,911.746,0,35.1,67.8,3.5,,
+Raw TCP IPv6,,6,1,gateway_to_rd15,2,6.0,900.036,900.441,0,35.1,67.2,8.5,,
+Raw TCP IPv6,,6,1,gateway_to_rd15,3,6.0,907.556,907.077,0,34.4,68.4,7.8,,
+Raw TCP IPv6,,6,4,gateway_to_rd15,1,6.0,907.736,908.642,0,35.5,40.4,7.0,,
+WG IPv4 outer / IPv4 inner,4,4,1,rd15_to_gateway,1,6.01,454.038,454.1,0,46.1,82.6,15.4,3510528,421268448
+WG IPv4 outer / IPv4 inner,4,4,1,rd15_to_gateway,2,6.01,458.519,458.56,95,46.6,85.0,16.3,3517792,426626344
+WG IPv4 outer / IPv4 inner,4,4,1,rd15_to_gateway,3,6.0,452.611,452.583,0,46.3,83.9,18.1,3699616,419677072
+WG IPv4 outer / IPv4 inner,4,4,4,rd15_to_gateway,1,6.01,411.137,411.368,254,46.8,88.1,20.5,4596688,383043068
+WG IPv4 outer / IPv4 inner,4,4,1,gateway_to_rd15,1,6.0,450.698,451.394,0,48.7,85.6,10.4,420476552,1167008
+WG IPv4 outer / IPv4 inner,4,4,1,gateway_to_rd15,2,6.0,452.316,451.756,0,48.7,85.6,10.0,421885740,1135040
+WG IPv4 outer / IPv4 inner,4,4,1,gateway_to_rd15,3,6.0,452.641,452.883,0,49.0,85.5,10.9,422163140,1178048
+WG IPv4 outer / IPv4 inner,4,4,4,gateway_to_rd15,1,6.0,434.819,434.426,24,48.9,85.8,11.1,407712216,1715584
+WG IPv4 outer / IPv6 inner,4,6,1,rd15_to_gateway,1,6.0,439.547,439.869,77,46.1,84.2,18.6,3907360,413053400
+WG IPv4 outer / IPv6 inner,4,6,1,rd15_to_gateway,2,6.01,443.5,443.219,267,46.3,84.6,17.7,3938848,417644624
+WG IPv4 outer / IPv6 inner,4,6,1,rd15_to_gateway,3,6.0,436.577,436.533,107,45.8,84.8,18.4,3792864,411271912
+WG IPv4 outer / IPv6 inner,4,6,4,rd15_to_gateway,1,6.01,391.61,392.309,371,46.4,87.0,17.4,5317008,371470252
+WG IPv4 outer / IPv6 inner,4,6,1,gateway_to_rd15,1,6.0,440.605,440.522,0,51.2,82.2,20.3,415181240,1884816
+WG IPv4 outer / IPv6 inner,4,6,1,gateway_to_rd15,2,6.0,440.411,441.04,0,49.0,85.5,30.4,415313260,1487956
+WG IPv4 outer / IPv6 inner,4,6,1,gateway_to_rd15,3,6.0,440.234,440.459,0,49.6,85.4,14.4,417149268,1467280
+WG IPv4 outer / IPv6 inner,4,6,4,gateway_to_rd15,1,6.0,414.37,414.46,20,48.6,85.3,11.4,395986112,2008560
+WG IPv6 outer / IPv4 inner,6,4,1,rd15_to_gateway,1,6.0,440.961,440.432,92,45.4,83.0,15.7,3429344,410385724
+WG IPv6 outer / IPv4 inner,6,4,1,rd15_to_gateway,2,6.0,444.072,443.714,489,45.1,82.9,17.2,3348496,412505644
+WG IPv6 outer / IPv4 inner,6,4,1,rd15_to_gateway,3,6.01,437.131,437.408,45,45.9,84.8,14.7,3757200,407393252
+WG IPv6 outer / IPv4 inner,6,4,4,rd15_to_gateway,1,6.01,399.144,399.654,314,46.1,86.1,16.8,4647680,372288088
+WG IPv6 outer / IPv4 inner,6,4,1,gateway_to_rd15,1,6.0,422.754,422.792,0,55.2,85.6,11.4,394481856,2849312
+WG IPv6 outer / IPv4 inner,6,4,1,gateway_to_rd15,2,5.87,420.015,419.118,18,55.3,85.5,11.8,392561124,2714144
+WG IPv6 outer / IPv4 inner,6,4,1,gateway_to_rd15,3,5.99,422.06,422.392,0,54.8,86.1,11.7,392675016,3004640
+WG IPv6 outer / IPv4 inner,6,4,4,gateway_to_rd15,1,6.0,379.069,380.253,5,44.7,86.3,10.8,356696096,1656704
+WG IPv6 outer / IPv6 inner,6,6,1,rd15_to_gateway,1,6.01,443.035,443.002,352,45.9,82.8,18.1,4043376,419662904
+WG IPv6 outer / IPv6 inner,6,6,1,rd15_to_gateway,2,6.01,418.142,417.819,1487,41.2,80.2,13.9,2857392,399584764
+WG IPv6 outer / IPv6 inner,6,6,1,rd15_to_gateway,3,6.01,431.254,431.46,47,46.7,84.1,18.2,4145724,407621664
+WG IPv6 outer / IPv6 inner,6,6,4,rd15_to_gateway,1,6.01,396.671,397.143,165,46.1,86.1,17.7,5371584,374816680
+WG IPv6 outer / IPv6 inner,6,6,1,gateway_to_rd15,1,6.0,413.667,413.39,0,54.3,86.1,11.4,389617900,2810048
+WG IPv6 outer / IPv6 inner,6,6,1,gateway_to_rd15,2,6.0,415.241,415.496,0,55.2,86.2,10.3,392301848,3228368
+WG IPv6 outer / IPv6 inner,6,6,1,gateway_to_rd15,3,6.0,414.542,414.873,0,54.3,86.6,12.0,390315912,2704096
+WG IPv6 outer / IPv6 inner,6,6,4,gateway_to_rd15,1,6.0,366.485,366.878,31,44.8,86.3,11.4,349514236,1943104
